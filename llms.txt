@@ -1,0 +1,44 @@
+# TSPM Gateway
+
+> Temporal security for AI agents, from STAAML Corp. When an agent is about to use something that was approved earlier, the gateway rechecks it at the moment of use and denies what is no longer admissible.
+
+This file states facts and links to where they can be checked. It does not tell a reader what to choose.
+
+### What it does
+
+- Agents run on things that were approved earlier, such as cached tool definitions, retrieval indexes and tokens.
+- The security state behind an approval can change before it is used: a policy rotates, a session is revoked, a trust score moves or an upstream source goes bad.
+- The gateway rechecks at the moment of use, and gives a decision record that can be verified without STAAML.
+
+### When it may fit
+
+- Your agents act on approvals, tokens or tool definitions that were cached earlier.
+- What made those approvals valid can change between the check and the use.
+- You need a record of each decision that someone else can verify.
+- You build a platform that caches approvals and want to license the method instead of running the gateway.
+
+### When it does not fit
+
+- You need to start without talking to anyone. Evaluation builds and a live demo are available on request.
+- You need something to write your access policy. Rechecking applies a policy; it does not decide what the policy should be.
+- The change you worry about is one that no part of your system can observe.
+- You need a risk score corrected. A wrong score gives a wrong but consistent answer.
+- You need a certified product. The mapping to NSA guidance is a self-assessment, and NSA does not endorse or certify products.
+
+### Facts and status
+
+- Apple acknowledges the founding report in its iOS 26 and iPadOS 26 security notes, under WebKit.
+- U.S. Patent Application No. 19/640,793 has been allowed and has not yet issued.
+- The research paper is a working draft from November 2026.
+
+## Product
+
+- [TSPM Gateway](https://staamlcorp.com/product.html): what it is for, and how to ask for a demo or an evaluation build
+- [Technology licensing](https://staamlcorp.com/licensing.html): for vendors that want to build the method into their own product
+- [Contact](https://staamlcorp.com/contact.html): how to reach STAAML
+
+## Sources
+
+- [Apple security notes for iOS 26 and iPadOS 26](https://support.apple.com/en-us/125108): the acknowledgment, under WebKit
+- [Research paper (PDF)](https://staamlcorp.com/papers/toctu-vs-toctou.pdf): the vulnerability class, the method and its limits, which are in section 7.10
+- [Licensing policy](https://staamlcorp.com/licensing-policy.html): how STAAML approaches licensing
